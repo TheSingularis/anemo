@@ -38,6 +38,10 @@ review with a code-signing certificate attached, same as you did with
 NetworkMonitorGUI, since a signed binary from a known publisher carries more
 trust than an unsigned one regardless of language.
 
+## Support
+
+If Anemo is useful to you, you can [support it on Ko-fi](https://ko-fi.com/thesingularis).
+
 ## Notes
 
 - The app itself runs unelevated (`app.manifest` requests `asInvoker`). Only
